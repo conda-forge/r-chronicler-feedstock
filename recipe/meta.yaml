@@ -3,7 +3,7 @@
 
 package:
   name: r-chronicler
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6f56b7b5e74c3e43bca603393a733bdec35897780c831bdd3b483f01668c1110
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
